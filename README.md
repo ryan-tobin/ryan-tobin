@@ -15,7 +15,7 @@ Focus: functional genomics, cancer dependencies in the understudied human proteo
 
 | Project | Domain | Summary |
 | :--- | :--- | :--- |
-| [**`darkdep`**](https://github.com/ryan-tobin/darkdep) | Functional Genomics / BioML | Annotation-free cancer gene dependency prediction in the dark human proteome (`Tdark`) combining ESM-2 protein language models and paralog buffering under strict 30% MMseqs2 homology splits. *Preprint submitted to bioRxiv; archived on [Zenodo](https://doi.org/10.5281/zenodo.24802209).* |
+| [**`darkdep`**](https://github.com/ryan-tobin/darkdep) | Functional Genomics / BioML | Annotation-free cancer gene dependency prediction in the dark human proteome (`Tdark`) combining ESM-2 protein language models and paralog buffering under strict 30% MMseqs2 homology splits. *Preprint submitted to preprints.org; archived on [Zenodo](https://doi.org/10.5281/zenodo.24802209).* |
 | [**`GenoPath`**](https://github.com/ryan-tobin/GenoPath) | Tumor Evolution | Genomic and mutational analysis pipeline for clone prediction and cancer cell migration inference (developed with iGEM, Temple University). |
 | [**`rustframes`**](https://github.com/ryan-tobin/rustframes) | Scientific Computing | High-performance, memory-safe DataFrame and array library written from scratch in Rust. |
 | [**`vcf-fasta-parser`**](https://github.com/ryan-tobin/vcf-fasta-parser) | Bioinformatics Systems | Dependency-free ANSI C CLI parser for VCF and FASTA biological sequence files. |
