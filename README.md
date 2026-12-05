@@ -1,29 +1,29 @@
-# Hi, I'm Ryan Tobin
+### Ryan M. Tobin
 
-## Software Engineer & Data Analyst
+**Computational Biology & Machine Learning Researcher** — Philadelphia, PA  
+Focus: functional genomics, cancer dependencies in the understudied human proteome, protein language models, and high-performance scientific computing.
 
-Welcome to my portfolio! I'm a software engineer and data analyst with over 3 years of practical experience. I have a passion for coding and analyzing data, particularly in the fields of genomics and bioinformatics. Explore my projects and feel free to get in touch!
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--0116--3826-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0116-3826)
+[![Zenodo](https://img.shields.io/badge/Zenodo-darkdep_v0.1.0-1682D4?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24802209)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ryanntobinn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ryanntobinn)
+[![Website](https://img.shields.io/badge/Web-ryan--tobin.github.io-24292F?style=flat-square)](https://ryan-tobin.github.io)
+[![Email](https://img.shields.io/badge/Email-ryantobin119%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ryantobin119@gmail.com)
 
-[View My Work](#projects) • [Contact Me](#contact)
+---
 
-## About Me
+#### Selected Work
 
-I am a software engineer and data analyst passionate about coding, analyzing data, and developing innovative solutions in genomics and bioinformatics. My work bridges technology and science, and I enjoy collaborating with interdisciplinary teams to solve complex problems. While my main coding languages are Python and R, I am also proficient in various frontend and backend technologies such as Java, JavaScript, Node.js, and more. I'm always eager to learn and grow as part of a dynamic software engineering team.
+| Project | Domain | Summary |
+| :--- | :--- | :--- |
+| [**`darkdep`**](https://github.com/ryan-tobin/darkdep) | Functional Genomics / BioML | Annotation-free cancer gene dependency prediction in the dark human proteome (`Tdark`) combining ESM-2 protein language models and paralog buffering under strict 30% MMseqs2 homology splits. *Preprint submitted to bioRxiv; archived on [Zenodo](https://doi.org/10.5281/zenodo.24802209).* |
+| [**`GenoPath`**](https://github.com/ryan-tobin/GenoPath) | Tumor Evolution | Genomic and mutational analysis pipeline for clone prediction and cancer cell migration inference (developed with iGEM, Temple University). |
+| [**`rustframes`**](https://github.com/ryan-tobin/rustframes) | Scientific Computing | High-performance, memory-safe DataFrame and array library written from scratch in Rust. |
+| [**`vcf-fasta-parser`**](https://github.com/ryan-tobin/vcf-fasta-parser) | Bioinformatics Systems | Dependency-free ANSI C CLI parser for VCF and FASTA biological sequence files. |
 
-## Skills & Technologies
+---
 
-- Python
-- SQL (Postgre)
-- JavaScript, TypeScript
-- C
-- Go 
-- Java
+#### Technical Stack
 
-## Contact Me
-
-Feel free to reach out for collaborations, questions, or just to say hi!
-
-**Email:** [ryantobin119@gmail.com](mailto:ryantobin119@gmail.com)  
-**LinkedIn:** [linkedin.com/in/ryanntobinn](https://www.linkedin.com/in/ryanntobinn) <br>
-**Website:** [ryan-tobin.github.io](https://ryan-tobin.github.io)
-
+- **ML & Bioinformatics:** Python, PyTorch, ESM-2 / Protein Language Models, scikit-learn, MMseqs2, R, DepMap / gnomAD / Pharos
+- **Systems & Data:** Rust, C, Go, PostgreSQL, Modal (cloud GPUs), Docker, GitHub Actions
+- **Web & Tooling:** TypeScript, JavaScript, Node.js, Java
